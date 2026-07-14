@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opera-eval"
+version = "0.1.0"
+description = "Deployment-aware evaluation by risk profiles, not points: deployment signatures, frontiers, and OPERA/R-OPERA selection."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Anonymous (double-blind)" }]
+keywords = ["evaluation", "model-selection", "distribution-shift",
+            "leaderboards", "llm-evaluation", "robustness"]
+dependencies = ["numpy>=1.22"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.5"]
+dev = ["pytest", "scikit-learn"]
+
+[tool.setuptools]
+packages = ["opera_eval"]

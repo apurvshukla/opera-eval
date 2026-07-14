@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+# data files are never committed (MIMIC-IV DUA; large public downloads)
+*.parquet
+*.pkl
+mimic_iv_registry.csv
